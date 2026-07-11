@@ -1,0 +1,32 @@
+{
+  "name": "@caravan/matcher",
+  "version": "0.0.1-alpha.0",
+  "private": false,
+  "description": "off-chain matcher \u2014 sealed-intent clustering, tier-curve walk, uniform-price clearing, Merkle commitments + inclusion receipts, attestation interface (mock TEE on testnet). EXPERIMENTAL \u2014 TEST NETWORK ONLY \u2014 NOT A FINANCIAL PRODUCT OR SERVICE \u2014 NO REAL FUNDS \u2014 AS IS, NO WARRANTY, NO LIABILITY \u2014 USE AT YOUR OWN RISK",
+  "license": "BUSL-1.1",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "packageManager": "pnpm@9.15.9",
+  "devDependencies": {
+    "@types/node": "^20",
+    "eslint": "^9",
+    "prettier": "^3",
+    "typescript": "^5",
+    "typescript-eslint": "^8",
+    "vitest": "^2"
+  }
+}
